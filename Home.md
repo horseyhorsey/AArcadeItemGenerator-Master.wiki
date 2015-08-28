@@ -51,4 +51,5 @@ After they generate load up AA and middle click to spawn as usual. Filter the li
 ------------------------------------------------------------------
 ### Building from a rom folder
 
+Self explanatory here. You only set Rom path, Item Type, App (emu profile), default model and optional directorys.
 
