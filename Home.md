@@ -45,7 +45,7 @@ Set the Screens and Marquees directory. This will create a full path hardlink to
 
 Now generate items for hyperspin and you will find your items in the library under MAME.
 
-After they generate load up AA and middle click to spawn as usual. Filter the list on the top right by selecting MAME. All of you items should be here and when you add you should see all artwork and will be launchable with RL.
+After they generate load up AA and middle click to spawn as usual. Filter the list on the top right by selecting MAME. All of your items should be here and when you add you should see all artwork and will be launchable with RL.
 
 
 ------------------------------------------------------------------
