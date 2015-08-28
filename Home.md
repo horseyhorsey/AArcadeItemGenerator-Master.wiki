@@ -1,5 +1,6 @@
 ![](https://cloud.githubusercontent.com/assets/5377332/9556331/dd4d0f70-4dcb-11e5-96e0-7070b741f560.png)
 
+## Create a new app file for RocketLaunch
 ### ## aarcade\apps\RocketLaunchMame.app
 
     "app"
@@ -31,3 +32,15 @@
 	"description"		"Lancher for frontends"
 	"disabled"		"0"
     }
+
+    Set the rom path and an extension. (This is just so AArcade doesn't complain about missing file as you can't supply RL with just the romname.
+
+    Set the Item type. Just use MAME here and then your items get created "aarcade\library\MAME". You can also see you will have MAME inside of AArcade to be filtered.
+
+Set the .app name from the above example: RockLaunchMame.
+
+Set a default model to be used for a game when you spawn a cab. Just type the path to it. models/cabinets/two_player_arcade.
+
+Set the Screens and Marquees directory. This will create a full path hardlink to the image.
+
+
