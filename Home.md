@@ -1,10 +1,10 @@
 ![](https://cloud.githubusercontent.com/assets/5377332/9556331/dd4d0f70-4dcb-11e5-96e0-7070b741f560.png)
 
-    aarcade\apps\RocketLaunchMame.app
+### ## aarcade\apps\RocketLaunchMame.app
 
     "app"
     {
-	    "name"		"RocketLaunch"
+	    "name"		"RocketLaunchMame"
 	    "executable"		"I:\RocketLauncher\RocketLauncher.exe"
 	"filetypes"
 	{
