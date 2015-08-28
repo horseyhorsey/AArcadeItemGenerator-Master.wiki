@@ -39,8 +39,16 @@
 
 Set the .app name from the above example: RockLaunchMame.
 
-Set a default model to be used for a game when you spawn a cab. Just type the path to it. models/cabinets/two_player_arcade.
+Set a default model to be used for a game when you spawn a cab. Just type the path to it. models/cabinets/two_player_arcade.mdl
 
 Set the Screens and Marquees directory. This will create a full path hardlink to the image.
+
+Now generate items for hyperspin and you will find your items in the libary under MAME.
+
+After they generate load up AA and middle click to spawn as usual. Filter the list on the top right by selecting MAME. All of you items should be here and when you add you should see all artwork and will be launchable with RL.
+
+
+------------------------------------------------------------------
+### Building from a rom folder
 
 
